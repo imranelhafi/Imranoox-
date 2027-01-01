@@ -1,0 +1,6 @@
+{
+  "name": "Atlas Drive",
+  "description": "Realistic manual driving simulator with clutch, gas, brake, H-pattern gearbox, reverse gear with backup camera, synthesized engine audio, and scenic highways.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
